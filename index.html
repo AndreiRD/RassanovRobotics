@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Rassanov Robotics — роботизация бизнеса | Андрей Рассанов</title>
+  <meta name="description" content="Роботизация производства, складов, торговых центров и магазинов. Подбор роботов для инспекции, перевозки грузов и уборки. Андрей Рассанов.">
+  <link rel="icon" href="assets/rr.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/700Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="main.js"></script>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true">
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
+  <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16q-1 0-1-2V5q0-2 2-2h9q2 0 2 2"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+</svg>
+<a class="skip" href="#main">К содержанию</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img src="assets/rr.svg" alt="" width="50" height="34"><span>Rassanov Robotics</span></a>
+    <nav id="nav" aria-label="Разделы сайта">
+      <a href="#industries">Отрасли</a><a href="#tasks">Задачи</a><a href="#approach">Как работаю</a><a href="#about">Обо мне</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <a class="outline" href="mailto:info@rassanovrobotics.pro"><svg aria-hidden="true"><use href="#mail"/></svg>Написать мне</a>
+    <button id="menu" aria-label="Меню" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="headline">
+    <div class="wrap hero-inner">
+      <div class="intro">
+        <p class="eyebrow">Промышленная и сервисная робототехника</p>
+        <h1 id="headline">Роботы для<br>вашего бизнеса<span>.</span></h1>
+        <p class="lead">Помогаю подобрать решения для инспекции, перевозки грузов и уборки. Оцениваю, как они справятся с задачей на вашем объекте и когда окупятся.</p>
+        <a class="primary" href="#contact">Обсудить задачу</a>
+        <a class="text-link" href="#tasks">Возможности роботизации</a>
+      </div>
+      <div class="hero-media">
+        <div class="visual" aria-hidden="true">
+          <img class="active" src="assets/cleaning.webp" fetchpriority="high" alt="">
+          <img src="assets/transport.webp" fetchpriority="low" alt="">
+          <img src="assets/inspection.webp" fetchpriority="low" alt="">
+        </div>
+        <div class="slider" role="group" aria-label="Сценарии применения роботов">
+          <div class="slide-text">
+            <div class="slide-label">Сценарии применения</div>
+            <div aria-live="polite" aria-atomic="true" id="caption">Автономная уборка в ТЦ</div>
+          </div>
+          <div class="count" aria-hidden="true"><span id="current">01</span><span class="track"><i></i></span><span>03</span></div>
+          <div class="controls">
+            <button aria-label="Предыдущий сценарий" id="prev"><svg aria-hidden="true"><use href="#chevron"/></svg></button>
+            <button aria-label="Следующий сценарий" id="next"><svg aria-hidden="true"><use href="#chevron"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="wrap industries" id="industries" aria-labelledby="industries-title">
+    <h2 id="industries-title">Где применима робототехника</h2>
+    <div class="industry-grid">
+      <div><h3>Промышленность и энергетика</h3><p>Инспекция оборудования, обход сложных зон, перевозка деталей.</p></div>
+      <div><h3>Склады и логистика</h3><p>Перемещение паллет и тары, уборка больших площадей.</p></div>
+      <div><h3>Торговые центры и недвижимость</h3><p>Уборка общественных пространств, эксплуатация инфраструктуры.</p></div>
+      <div><h3>Ритейл и магазины</h3><p>Уборка торговых залов, доставка товаров внутри объекта, сбор данных о полках.</p></div>
+    </div>
+  </section>
+
+  <section id="tasks">
+    <div class="wrap section">
+      <div class="section-head">
+        <h2>Что можно поручить роботам</h2>
+        <p>Практические задачи и показатели, по которым можно оценить результаты испытаний.</p>
+      </div>
+      <div class="tasks">
+        <article>
+          <svg class="icon" viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M5 16V6h10m18 0h10v10M5 32v10h10m18 0h10V32M9 24Q24 4 39 24 24 44 9 24Z"/>
+            <circle cx="24" cy="24" r="5.5" class="accent"/>
+          </svg>
+          <h3>Инспекция и обходы</h3>
+          <p>Снимать показания приборов, искать перегрев оборудования и собирать фотоотчёты. Снизить необходимость присутствия сотрудников в сложных и опасных зонах.</p>
+          <details><summary>Что проверим на пилоте</summary>
+            <p>Пройдёт ли робот маршрут, снимет ли показания разных приборов, передаст ли данные при слабой связи. Сравним с результатами ручного обхода.</p>
+            <strong>Главный показатель</strong><p>Доля точек, где получены достоверные данные без помощи оператора.</p>
+            <a class="topic" href="mailto:info@rassanovrobotics.pro?subject=Роботизация%20обходов">Обсудить маршрут</a>
+          </details>
+        </article>
+        <article>
+          <svg class="icon" viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M11 30V13L24 6l13 7v17M11 13l13 7 13-7M24 20v10M5 30h38v8H5z"/>
+            <path class="accent" d="M17.5 9.5l13 7V22M11 42h6m14 0h6"/>
+          </svg>
+          <h3>Внутренняя логистика</h3>
+          <p>Перемещать товары, тару, комплектующие и другие грузы между зонами склада, производства или торгового объекта. Освободить время персонала для основных операций.</p>
+          <details><summary>Что проверим на пилоте</summary>
+            <p>Протестируем маршруты с типовым грузом в загруженную смену. Учтём ожидание, время приёмки груза и зарядку.</p>
+            <strong>Главный показатель</strong><p>Стоимость и количество своевременно выполненных рейсов за смену.</p>
+            <a class="topic" href="mailto:info@rassanovrobotics.pro?subject=Роботизация%20логистики">Обсудить перевозку</a>
+          </details>
+        </article>
+        <article>
+          <svg class="icon" viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M6 31h30l-2-12a6 6 0 0 0-6-5H13a6 6 0 0 0-6 5Zm3 0v5h24v-5M4 41h35m-24-5v5m6-5v5m6-5v5M7 23h27"/>
+            <path class="accent" d="M37 3q0 7 7 7-7 0-7 7 0-7-7-7 7 0 7-7ZM13 27h5"/>
+          </svg>
+          <h3>Профессиональная уборка</h3>
+          <p>Автономно подметать и мыть полы складов, цехов, магазинов и общественных пространств. Поддерживать согласованный уровень чистоты в течение дня.</p>
+          <details><summary>Что проверим на пилоте</summary>
+            <p>Измерим фактическую площадь уборки на вашем покрытии. Учтём трафик людей, тип загрязнений, заправку и ручную доработку.</p>
+            <strong>Главный показатель</strong><p>Стоимость уборки квадратного метра при согласованном качестве и частоте проходов.</p>
+            <a class="topic" href="mailto:info@rassanovrobotics.pro?subject=Роботизация%20уборки">Обсудить уборку</a>
+          </details>
+        </article>
+      </div>
+      <div class="other-task"><div><h3>Есть другая задача?</h3><p>Например, фотофиксация товаров и ценников на полках или роботизация нестандартного маршрута. Рассмотрим возможность применения мобильной платформы и нужных датчиков.</p></div><a class="outline" href="mailto:info@rassanovrobotics.pro?subject=Задача%20по%20роботизации">Обсудить</a></div>
+    </div>
+  </section>
+  <section id="approach" class="wrap section">
+    <div class="section-head"><h2>От задачи к решению</h2><p>Сначала выясняем, какая операция требует автоматизации. Подбираем технологию с понятными критериями успеха.</p></div>
+    <div class="steps">
+      <article><span class="step-index">01</span><h3>Разбираем процесс</h3><p>Изучаем объект, маршруты, объём работ, ограничения и текущие затраты. Определяем, какие операции имеет смысл передать роботу.</p></article>
+      <article><span class="step-index">02</span><h3>Подбираем решение</h3><p>Сравниваем подходящие платформы. Согласуем условия пилота и показатели производительности, качества и безопасности.</p></article>
+      <article><span class="step-index">03</span><h3>Считаем экономику</h3><p>Оцениваем результаты испытаний, стоимость оборудования, интеграции и сервиса, реальную нагрузку и срок окупаемости.</p></article>
+    </div>
+  </section>
+  <section id="about">
+    <div class="wrap section bio">
+      <figure class="portrait"><img loading="lazy" src="assets/andrei.webp" alt="Андрей Рассанов" width="640" height="640"></figure>
+      <div class="bio-text">
+        <p class="eyebrow">Обо мне</p>
+        <h2>Андрей Рассанов</h2>
+        <p class="bio-role">Развитие бизнеса в робототехнике</p>
+        <p>Инженер по образованию. Более десяти лет работал в нефтесервисе — в Schlumberger и Weatherford. Сейчас развиваю направление робототехники в VVP Group.</p>
+        <p>Предлагаю начать с вашей задачи и условий работы. Понимание того, как устроен процесс, позволяет выбрать подходящую платформу и оценить экономику проекта.</p>
+        <a href="#contact" class="text-link">Связаться со мной</a>
+      </div>
+    </div>
+  </section>
+  <section id="contact">
+    <div class="wrap section contact-split">
+      <div>
+        <p class="eyebrow">Контакты</p>
+        <h2>Обсудим вашу задачу?</h2>
+        <p>Расскажите, что хотите поручить роботу, где он будет работать и какой результат ожидаете.</p>
+      </div>
+      <div class="contact-panel">
+        <span class="contact-label">Напишите на почту</span>
+        <div class="contact-actions">
+          <a href="mailto:info@rassanovrobotics.pro" class="email">info@rassanovrobotics.pro</a>
+          <button id="clipboard" aria-label="Скопировать адрес почты" title="Скопировать адрес"><svg aria-hidden="true"><use href="#copy"/></svg></button>
+        </div>
+        <a href="andrei-rassanov.vcf" class="outline" download>Сохранить контакт</a>
+        <div role="status" id="feedback"></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><a class="brand" href="#top"><img src="assets/rr.svg" alt="" width="36" height="25">Rassanov Robotics</a><small>Личная страница Андрея Рассанова. Изображения роботов — иллюстрации сценариев.</small></div></footer>
+</body>
+</html>
