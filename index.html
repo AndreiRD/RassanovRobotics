@@ -26,7 +26,7 @@
       <a href="#industries">Отрасли</a><a href="#tasks">Задачи</a><a href="#approach">Как работаю</a><a href="#about">Обо мне</a>
       <a href="#contact">Контакты</a>
     </nav>
-    <a class="outline" href="mailto:info@rassanovrobotics.pro"><svg aria-hidden="true"><use href="#mail"/></svg>Написать мне</a>
+    <a class="outline" href="#lead-form">Оставить заявку</a>
     <button id="menu" aria-label="Меню" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
   </div>
 </header>
@@ -37,7 +37,7 @@
         <p class="eyebrow">Промышленная и сервисная робототехника</p>
         <h1 id="headline">Роботы для<br>вашего бизнеса<span>.</span></h1>
         <p class="lead">Помогаю подобрать решения для инспекции, перевозки грузов и уборки. Оцениваю, как они справятся с задачей на вашем объекте и когда окупятся.</p>
-        <a class="primary" href="#contact">Обсудить задачу</a>
+        <a class="primary" href="#lead-form">Обсудить задачу</a>
         <a class="text-link" href="#tasks">Возможности роботизации</a>
       </div>
       <div class="hero-media">
@@ -143,19 +143,24 @@
   </section>
   <section id="contact">
     <div class="wrap section contact-split">
-      <div>
+      <div class="contact-intro">
         <p class="eyebrow">Контакты</p>
         <h2>Обсудим вашу задачу?</h2>
         <p>Расскажите, что хотите поручить роботу, где он будет работать и какой результат ожидаете.</p>
-      </div>
-      <div class="contact-panel">
-        <span class="contact-label">Напишите на почту</span>
-        <div class="contact-actions">
-          <a href="mailto:info@rassanovrobotics.pro" class="email">info@rassanovrobotics.pro</a>
-          <button id="clipboard" aria-label="Скопировать адрес почты" title="Скопировать адрес"><svg aria-hidden="true"><use href="#copy"/></svg></button>
+        <div class="contact-panel">
+          <span class="contact-label">Или напишите напрямую</span>
+          <div class="contact-actions">
+            <a href="mailto:info@rassanovrobotics.pro" class="email">info@rassanovrobotics.pro</a>
+            <button id="clipboard" aria-label="Скопировать адрес почты" title="Скопировать адрес"><svg aria-hidden="true"><use href="#copy"/></svg></button>
+          </div>
+          <a href="andrei-rassanov.vcf" class="outline" download>Сохранить контакт</a>
+          <div role="status" id="feedback"></div>
         </div>
-        <a href="andrei-rassanov.vcf" class="outline" download>Сохранить контакт</a>
-        <div role="status" id="feedback"></div>
+      </div>
+      <div class="lead-panel" id="lead-form" aria-label="Форма заявки">
+        <p class="form-fallback"><a href="https://forms.yandex.ru/u/6b2a1dc2902902c3446686cd" target="_blank" rel="noopener noreferrer">Открыть форму в отдельной вкладке</a></p>
+        <script src="https://forms.yandex.ru/_static/embed.js"></script>
+        <iframe src="https://forms.yandex.ru/u/6b2a1dc2902902c3446686cd?iframe=1&amp;theme=light" title="Оставить заявку на роботизацию" name="ya-form-6b2a1dc2902902c3446686cd" width="100%" height="780"></iframe>
       </div>
     </div>
   </section>

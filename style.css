@@ -206,3 +206,13 @@ small{font-size:.86rem;color:#c6d1d6}
 }
 @media(max-width:350px){.eyebrow{font-size:.67rem} .hero-media{aspect-ratio:.96}.controls button{width:35px;height:35px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+/* Embedded lead form — keep the public contact details as an alternate channel. */
+.contact-split{grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);align-items:start}
+.contact-intro{min-width:0;padding-top:.45rem}
+.contact-intro .contact-panel{margin-top:clamp(1.7rem,3vw,2.9rem)}
+.lead-panel{min-width:0;max-width:100%;padding:clamp(.65rem,1.3vw,1.15rem);border-radius:8px;background:#fff;color:var(--ink);scroll-margin-top:1.2rem}
+.lead-panel iframe{display:block;width:100%;max-width:100%;border:0;background:#fff}
+#contact .lead-panel .form-fallback{margin:.65rem .5rem .3rem;font-size:.88rem;line-height:1.55;color:var(--dim);max-width:none}
+.form-fallback a{font-weight:700;color:var(--accent-dark);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:940px){.contact-split{grid-template-columns:minmax(0,1fr)}.contact-intro .contact-panel{margin-top:1.5rem}.lead-panel{padding:.5rem}}
