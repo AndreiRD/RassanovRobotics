@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17252e">
+  <title>Роботизированные инспекции оборудования — Rassanov Robotics</title>
+  <meta name="description" content="Роботизированные обходы промышленных объектов: визуальная, тепловая и акустическая диагностика, контроль приборов, безопасность персонала. Подбор решения и пилотный проект.">
+  <link rel="canonical" href="https://rassanovrobotics.pro/inspection.html">
+  <meta property="og:title" content="Роботизированные инспекции — Rassanov Robotics">
+  <meta property="og:description" content="Передайте регулярные обходы роботу. Получайте данные о состоянии оборудования и планируйте обслуживание.">
+  <meta property="og:image" content="https://rassanovrobotics.pro/assets/inspection.webp">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/rr.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/700Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="style.css?v=0.4">
+  <link rel="stylesheet" href="inspection.css?v=0.4">
+  <script defer src="inspection.js"></script>
+</head>
+<body class="inspection-page" id="top">
+<a class="skip" href="#main">К содержанию</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="assets/rr.svg" alt="" width="50" height="34"><span>Rassanov Robotics</span></a>
+    <nav id="nav" aria-label="Разделы сайта">
+      <a href="index.html">Главная</a>
+      <a href="#measurements">Диагностика</a>
+      <a href="#economics">Экономика</a>
+      <a href="#cases">Кейсы</a>
+      <a href="#pilot">Пилот</a>
+    </nav>
+    <a class="outline" href="index.html#lead-form">Оставить заявку</a>
+    <button id="menu" aria-label="Меню" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+<main id="main">
+  <section class="ins-hero" aria-labelledby="ins-title">
+    <div class="wrap ins-hero-grid">
+      <div>
+        <a class="ins-back" href="index.html">← Все направления роботизации</a>
+        <h1 id="ins-title">Роботизированные<br class="desktop-break"> инспекции<span>.</span></h1>
+        <p class="ins-lead">Регулярные обходы оборудования без постоянного присутствия человека в опасных и труднодоступных зонах.</p>
+        <p class="ins-sublead">Мобильный робот проходит маршруты, снимает показания приборов, выявляет отклонения и передаёт данные техническим специалистам.</p>
+        <a class="primary" href="index.html#lead-form">Обсудить ваш объект</a>
+      </div>
+      <figure class="ins-hero-photo">
+        <img src="assets/inspection.webp" fetchpriority="high" alt="Иллюстрация мобильного робота с датчиками при обходе промышленного оборудования">
+        <figcaption>Сценарий автономного обхода промышленного объекта</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="wrap section" aria-labelledby="benefits-title">
+    <div class="section-head">
+      <h2 id="benefits-title">Зачем роботизировать обходы</h2>
+      <p>Робот не заменяет инженера-диагноста. Он берёт на себя повторяемый сбор данных, а специалисты анализируют отклонения и принимают решения.</p>
+    </div>
+    <div class="ins-benefits">
+      <article><span class="ins-kicker">Охрана труда</span><h3>Меньше времени в опасных зонах</h3><p>Удалённый осмотр позволяет сократить часть регулярных посещений участков с высокой температурой, загрязнением, шумом и другими рисками.</p></article>
+      <article><span class="ins-kicker">Надёжность</span><h3>Раннее выявление отклонений</h3><p>Повторные измерения позволяют отслеживать изменение состояния оборудования и находить признаки развивающихся неисправностей.</p></article>
+      <article><span class="ins-kicker">Эксплуатация</span><h3>Больше данных о каждом активе</h3><p>Фотографии, показания и история измерений привязываются к точке маршрута и времени. Сотрудники концентрируются на диагностике и ремонте.</p></article>
+    </div>
+  </section>
+
+  <section class="ins-light" id="measurements" aria-labelledby="measure-title">
+    <div class="wrap section">
+      <div class="section-head">
+        <h2 id="measure-title">Что робот может контролировать</h2>
+        <p>Полезную нагрузку подбираем под оборудование, требуемые измерения и условия эксплуатации. Не все датчики нужны на каждом объекте.</p>
+      </div>
+      <div class="ins-measure-grid">
+        <article class="ins-measure"><div class="ins-measure-tag">Визуальная</div><h3>Приборы и состояние оборудования</h3><p>Камеры: считывание шкал, индикаторов, положений арматуры; фотофиксация видимых течей и повреждений.</p></article>
+        <article class="ins-measure"><div class="ins-measure-tag">Тепловая</div><h3>Перегрев и температурные тренды</h3><p>Тепловизор: подшипники, электродвигатели, насосы, шкафы и другие точки с характерными температурными аномалиями.</p></article>
+        <article class="ins-measure"><div class="ins-measure-tag">Акустическая</div><h3>Утечки и аномальные звуки</h3><p>Микрофоны и акустические камеры: поиск утечек сжатого воздуха, обнаружение изменений в звуке работающих механизмов.</p></article>
+        <article class="ins-measure"><div class="ins-measure-tag">Газоанализ</div><h3>Контроль газовой среды</h3><p>Газоанализаторы для выбранных веществ и диапазонов. Метод измерения, размещение датчика и класс защиты определяются задачей.</p></article>
+        <article class="ins-measure"><div class="ins-measure-tag">Пространственная</div><h3>Геометрия и изменения среды</h3><p>Камеры и LiDAR: картографирование, фиксация состояния проходов и изменений на участках, где это технически применимо.</p></article>
+        <article class="ins-measure"><div class="ins-measure-tag">Специальные измерения</div><h3>Вибрация и дополнительные параметры</h3><p>При необходимости — специализированная нагрузка или интеграция с существующими датчиками. Контактные измерения требуют отдельной проработки.</p></article>
+      </div>
+      <p class="ins-note">Способности зависят от платформы, сенсоров, алгоритмов, условий освещения, связи и допустимых погрешностей. Робот не заменяет обязательные регламентные измерения и непрерывные системы защиты.</p>
+    </div>
+  </section>
+
+  <section class="wrap section" aria-labelledby="comparison-title">
+    <div class="section-head">
+      <h2 id="comparison-title">Мобильный робот дополняет стационарные датчики</h2>
+      <p>Не обязательно оснащать каждый актив отдельным комплектом датчиков. Один робот может последовательно обследовать множество точек, где периодических измерений достаточно.</p>
+    </div>
+    <div class="ins-compare">
+      <article><h3>Ручной обход</h3><p>Гибкость и экспертная оценка. Контактная диагностика, сложные дефекты, нестандартные действия.</p><div class="ins-compare-bottom">Когда требуется решение и действие специалиста.</div></article>
+      <article><h3>Стационарные датчики</h3><p>Непрерывное измерение выбранных параметров, высокочастотный сбор данных и системный контроль.</p><div class="ins-compare-bottom">Когда нужна постоянная регистрация состояния.</div></article>
+      <article class="ins-compare-feature"><h3>Роботизированный обход</h3><p>Повторяемые маршруты, несколько типов измерений и документирование состояния оборудования.</p><div class="ins-compare-bottom">Когда нужен регулярный осмотр многих точек.</div></article>
+    </div>
+  </section>
+
+  <section class="ins-dark" aria-labelledby="workflow-title">
+    <div class="wrap section">
+      <div class="section-head">
+        <h2 id="workflow-title">От маршрута до техобслуживания</h2>
+        <p>Ценность создаётся не самим фактом передвижения робота, а тем, как результаты измерений превращаются в действия по обслуживанию.</p>
+      </div>
+      <ol class="ins-workflow">
+        <li><span>01</span><h3>Маршрут</h3><p>Расписание, карта объекта, контрольные точки и задания на измерение.</p></li>
+        <li><span>02</span><h3>Сбор данных</h3><p>Показания, фото, время, идентификатор актива и отметка о выполнении.</p></li>
+        <li><span>03</span><h3>Обнаружение</h3><p>Сравнение с порогами, анализ трендов и уведомление об отклонениях.</p></li>
+        <li><span>04</span><h3>Реакция</h3><p>Проверка специалистом, постановка задачи в системе ТОиР и повторное измерение.</p></li>
+      </ol>
+      <p class="ins-dark-note">Интеграцию с EAM/CMMS, системами мониторинга и корпоративной ИТ-инфраструктурой оцениваем отдельно с учётом доступных API и требований информационной безопасности.</p>
+    </div>
+  </section>
+
+  <section class="wrap section" aria-labelledby="fields-title">
+    <div class="section-head"><h2 id="fields-title">Где это применимо</h2><p>Начать можно с одного повторяемого маршрута на объекте.</p></div>
+    <div class="ins-fields">
+      <article><h3>Энергетика</h3><p>Машинные залы, насосные, котельные, вспомогательное оборудование.</p></article>
+      <article><h3>Нефтегаз и химия</h3><p>Участки технологического оборудования, трубопроводов и компрессорных.</p></article>
+      <article><h3>Металлургия и производство</h3><p>Приводы, редукторы, конвейеры, электрошкафы и технологические линии.</p></article>
+      <article><h3>Горнодобыча</h3><p>Дробильные комплексы, насосные станции, транспортные участки.</p></article>
+      <article><h3>Инфраструктура и ЖКХ</h3><p>Технические помещения, тоннели, коллекторы и инженерные коммуникации.</p></article>
+      <article><h3>Склады и коммерческие объекты</h3><p>Технические обходы инженерных систем, вентиляции и электроснабжения.</p></article>
+    </div>
+    <p class="ins-note">Работа на опасных объектах, во взрывоопасных средах и иных зонах с особыми требованиями возможна только при наличии соответствующего допуска, требуемой сертификации оборудования и согласованной оценке рисков.</p>
+  </section>
+
+  <section class="ins-light" id="economics" aria-labelledby="econ-title">
+    <div class="wrap section">
+      <div class="section-head">
+        <h2 id="econ-title">Из чего складывается экономический эффект</h2>
+        <p>До внедрения важно оценить стоимость текущего процесса, а не только цену робота. Модель окупаемости строится на данных конкретного предприятия.</p>
+      </div>
+      <div class="ins-econ">
+        <div class="ins-econ-feature">
+          <h3>Потенциально предотвращённые простои</h3>
+          <p>Отклонение, обнаруженное до остановки линии, даёт возможность запланировать обслуживание. Эффект определяется стоимостью простоя, вероятностью отказа и результатом предпринятых мер.</p>
+          <div class="ins-econ-line"></div>
+          <h3>Снижение энергопотерь</h3>
+          <p>Например, обнаружение и устранение утечек сжатого воздуха. Экономию рассчитываем после ремонта по фактическим параметрам системы.</p>
+        </div>
+        <div class="ins-econ-list">
+          <article><h3>Высвобождение времени персонала</h3><p>Часы механических обходов, которые можно перенаправить на технический анализ и ремонт.</p></article>
+          <article><h3>Расширение охвата контроля</h3><p>Дополнительные измерения там, где ручные обходы редки или сложны, без отдельного комплекта датчиков для каждой точки.</p></article>
+          <article><h3>Полная стоимость владения</h3><p>Платформа, датчики, ПО, интеграция, обучение, обслуживание, ремонт и эксплуатационные расходы.</p></article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section" id="cases" aria-labelledby="cases-title">
+    <div class="section-head">
+      <h2 id="cases-title">Как это работает на практике</h2>
+      <p>Публичные примеры внедрений других компаний. Они показывают возможные сценарии применения, но не гарантируют аналогичные результаты на вашем объекте.</p>
+    </div>
+    <div class="ins-case-grid">
+      <article>
+        <div class="ins-case-meta">Пищевая промышленность · Бельгия</div><h3>AB InBev</h3>
+        <div class="ins-stat">1 800</div><div class="ins-stat-label">инспекций в неделю</div>
+        <p>На десяти упаковочных линиях робот Spot обнаружил около 150 отклонений за первые шесть месяцев эксплуатации.</p>
+        <a class="ins-source" target="_blank" rel="noopener noreferrer" href="https://bostondynamics.com/case-studies/energy-savings-predictive-maintenance-at-ab-inbevs-largest-european-brewery/">Источник: Boston Dynamics ↗</a>
+      </article>
+      <article>
+        <div class="ins-case-meta">Цементное производство · Швейцария</div><h3>Vigier Ciment</h3>
+        <div class="ins-stat">127 ч</div><div class="ins-stat-label">предотвращённого простоя по оценке внедрения</div>
+        <p>За 16 месяцев ANYmal провёл свыше 33 тысяч инспекций. По оценке компании-вендора, выявленные проблемы помогли избежать затрат на простои примерно на $660 тыс.</p>
+        <a class="ins-source" target="_blank" rel="noopener noreferrer" href="https://www.anybotics.com/news/vigier-ciment-autonomous-inspection-case-study/">Источник: ANYbotics ↗</a>
+      </article>
+      <article>
+        <div class="ins-case-meta">Энергетика · Япония</div><h3>J-POWER</h3>
+        <div class="ins-stat">188</div><div class="ins-stat-label">точек измерений на 6 маршрутах</div>
+        <p>На геотермальной электростанции робот Spot снимает показания приборов, измеряет температуру и выявляет акустические и другие отклонения.</p>
+        <a class="ins-source" target="_blank" rel="noopener noreferrer" href="https://bostondynamics.com/case-studies/spot-at-j-power/">Источник: Boston Dynamics ↗</a>
+      </article>
+    </div>
+    <p class="ins-note">Приведённые проекты выполнены сторонними компаниями. Не являются собственными референсами Rassanov Robotics.</p>
+  </section>
+
+  <section class="ins-light" id="pilot" aria-labelledby="pilot-title">
+    <div class="wrap section">
+      <div class="section-head">
+        <h2 id="pilot-title">С чего начать: пилотный проект</h2>
+        <p>Подбираем решение под задачу, а не под конкретного производителя. Определяем измеримые критерии успеха до начала испытаний.</p>
+      </div>
+      <div class="ins-pilot">
+        <div class="ins-pilot-steps">
+          <article><span>1</span><div><h3>Обследуем объект</h3><p>Маршрут, оборудование, периодичность обходов, риски, условия связи, требования промышленной безопасности.</p></div></article>
+          <article><span>2</span><div><h3>Подбираем платформу и датчики</h3><p>Колёсная или шагающая платформа, камеры, тепловизор и другие сенсоры; прорабатываем ограничения и интеграцию.</p></div></article>
+          <article><span>3</span><div><h3>Проводим испытания</h3><p>Сравниваем с ручным процессом, подтверждаем качество данных, оцениваем экономику и условия масштабирования.</p></div></article>
+        </div>
+        <aside class="ins-kpi" aria-labelledby="kpi-title">
+          <h3 id="kpi-title">Что измеряем на пилоте</h3>
+          <ul>
+            <li>Доля точек с достоверными результатами</li>
+            <li>Повторяемость и погрешность измерений</li>
+            <li>Продолжительность обхода и охват маршрута</li>
+            <li>Количество вмешательств оператора</li>
+            <li>Время присутствия человека в рискованных зонах</li>
+            <li>Стоимость эксплуатации и потенциал экономии</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="ins-dark" aria-labelledby="contact-title">
+    <div class="wrap section ins-final">
+      <div><h2 id="contact-title">Обсудим ваш маршрут?</h2><p>Расскажите, какое оборудование требуется контролировать, где проходят обходы, как часто и какие измерения важны. Начнём с вашей задачи.</p></div>
+      <div class="ins-final-actions">
+        <a class="primary" href="index.html#lead-form">Оставить заявку</a>
+        <a class="ins-mail" href="mailto:info@rassanovrobotics.pro?subject=Роботизированные%20инспекции">info@rassanovrobotics.pro</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><a class="brand" href="index.html"><img src="assets/rr.svg" alt="" width="36" height="25">Rassanov Robotics</a><small>Личная страница Андрея Рассанова. Иллюстрация робота — визуализация сценария.</small><a class="ins-footer-link" href="index.html">На главную ↑</a></div></footer>
+</body>
+</html>

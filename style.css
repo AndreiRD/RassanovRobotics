@@ -216,3 +216,7 @@ small{font-size:.86rem;color:#c6d1d6}
 #contact .lead-panel .form-fallback{margin:.65rem .5rem .3rem;font-size:.88rem;line-height:1.55;color:var(--dim);max-width:none}
 .form-fallback a{font-weight:700;color:var(--accent-dark);text-decoration:underline;text-underline-offset:3px}
 @media(max-width:940px){.contact-split{grid-template-columns:minmax(0,1fr)}.contact-intro .contact-panel{margin-top:1.5rem}.lead-panel{padding:.5rem}}
+
+/* Navigation to the dedicated inspection page. */
+.inspection-link{display:block;width:fit-content;margin-top:1rem}
+@media(min-width:1181px) and (max-width:1390px){nav{gap:clamp(.85rem,1.35vw,1.25rem)}.bar{gap:1rem}}
