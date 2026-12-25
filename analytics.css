@@ -1,0 +1,55 @@
+/* Small, unobtrusive analytics preference panel — available on every page. */
+.analytics-consent[hidden],
+.analytics-preferences[hidden] { display: none !important; }
+.analytics-consent {
+  position: fixed;
+  inset: auto max(16px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  z-index: 20;
+  max-width: 860px;
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px 20px;
+  border: 1px solid var(--line, #d5dde0);
+  border-radius: 12px;
+  box-shadow: 0 8px 36px #17252e28;
+  background: #fff;
+  color: var(--ink, #17252e);
+  font-size: .88rem;
+  line-height: 1.55;
+}
+.analytics-consent-copy { flex: 1 1 420px; }
+.analytics-consent-copy strong { font-size: 1rem; line-height: 1.35; }
+.analytics-consent-copy p { margin: .28rem 0 0; color: var(--dim, #51616a); }
+.analytics-consent-copy a { text-decoration: underline; text-underline-offset: .15em; }
+.analytics-consent-actions { display: flex; flex: 0 0 auto; align-items: center; gap: 8px; }
+.analytics-consent-actions button {
+  font: inherit;
+  font-weight: 700;
+  padding: 10px 12px;
+  min-height: 44px;
+  border: 1px solid #aeb9be;
+  border-radius: 7px;
+  line-height: 1.3;
+}
+.analytics-accept { background: #fff; color: var(--ink, #17252e); }
+.analytics-decline { background: #fff; color: var(--ink, #17252e); }
+.analytics-consent-actions button:hover { background: #f0f3f4; border-color: #687a83; }
+.analytics-consent-actions button:focus-visible,
+.analytics-preferences:focus-visible { outline: 2px solid #f46c26; outline-offset: 3px; }
+.analytics-preferences {
+  flex: 0 0 auto;
+  color: #f0f3f4;
+  font-size: .8rem;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+  text-align: left;
+}
+@media (max-width: 700px) {
+  .analytics-consent { flex-direction: column; align-items: stretch; gap: 12px; padding: 14px; }
+  .analytics-consent-copy { flex: 0 1 auto; }
+  .analytics-consent-actions { justify-content: stretch; gap: 8px; }
+  .analytics-consent-actions button { flex: 1 1 0; }
+}

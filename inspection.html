@@ -16,6 +16,8 @@
   <link rel="stylesheet" href="style.css?v=0.4">
   <link rel="stylesheet" href="inspection.css?v=0.4">
   <script defer src="inspection.js"></script>
+  <link rel="stylesheet" href="analytics.css?v=0.5">
+  <script defer src="analytics.js?v=0.5"></script>
 </head>
 <body class="inspection-page" id="top">
 <a class="skip" href="#main">К содержанию</a>
@@ -29,7 +31,7 @@
       <a href="#cases">Кейсы</a>
       <a href="#pilot">Пилот</a>
     </nav>
-    <a class="outline" href="index.html#lead-form">Оставить заявку</a>
+    <a class="outline" href="index.html#lead-form" data-analytics-goal="lead_cta">Оставить заявку</a>
     <button id="menu" aria-label="Меню" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
   </div>
 </header>
@@ -41,7 +43,7 @@
         <h1 id="ins-title">Роботизированные<br class="desktop-break"> инспекции<span>.</span></h1>
         <p class="ins-lead">Регулярные обходы оборудования без постоянного присутствия человека в опасных и труднодоступных зонах.</p>
         <p class="ins-sublead">Мобильный робот проходит маршруты, снимает показания приборов, выявляет отклонения и передаёт данные техническим специалистам.</p>
-        <a class="primary" href="index.html#lead-form">Обсудить ваш объект</a>
+        <a class="primary" href="index.html#lead-form" data-analytics-goal="lead_cta">Обсудить ваш объект</a>
       </div>
       <figure class="ins-hero-photo">
         <img src="assets/inspection.webp" fetchpriority="high" alt="Иллюстрация мобильного робота с датчиками при обходе промышленного оборудования">
@@ -203,12 +205,22 @@
     <div class="wrap section ins-final">
       <div><h2 id="contact-title">Обсудим ваш маршрут?</h2><p>Расскажите, какое оборудование требуется контролировать, где проходят обходы, как часто и какие измерения важны. Начнём с вашей задачи.</p></div>
       <div class="ins-final-actions">
-        <a class="primary" href="index.html#lead-form">Оставить заявку</a>
-        <a class="ins-mail" href="mailto:info@rassanovrobotics.pro?subject=Роботизированные%20инспекции">info@rassanovrobotics.pro</a>
+        <a class="primary" href="index.html#lead-form" data-analytics-goal="lead_cta">Оставить заявку</a>
+        <a class="ins-mail" href="mailto:info@rassanovrobotics.pro?subject=Роботизированные%20инспекции" data-analytics-goal="email_click">info@rassanovrobotics.pro</a>
       </div>
     </div>
   </section>
 </main>
-<footer><div class="wrap"><a class="brand" href="index.html"><img src="assets/rr.svg" alt="" width="36" height="25">Rassanov Robotics</a><small>Личная страница Андрея Рассанова. Иллюстрация робота — визуализация сценария.</small><a class="ins-footer-link" href="index.html">На главную ↑</a></div></footer>
+<footer><div class="wrap"><a class="brand" href="index.html"><img src="assets/rr.svg" alt="" width="36" height="25">Rassanov Robotics</a><small>Личная страница Андрея Рассанова. Иллюстрация робота — визуализация сценария.</small><a class="ins-footer-link" href="index.html">На главную ↑</a><button type="button" class="analytics-preferences" id="analytics-settings" hidden>Настройки аналитики</button></div></footer>
+<aside id="analytics-consent" class="analytics-consent" aria-label="Настройки веб-аналитики" hidden>
+  <div class="analytics-consent-copy">
+    <strong>Аналитические cookies</strong>
+    <p>С вашего разрешения Яндекс Метрика помогает нам понять, какие страницы и решения интересны посетителям. Вы можете отказаться без ограничений в работе сайта. <a href="https://yandex.ru/legal/confidential/" target="_blank" rel="noopener noreferrer">Политика Яндекса</a>.</p>
+  </div>
+  <div class="analytics-consent-actions">
+    <button type="button" class="analytics-decline" id="analytics-decline">Отказаться</button>
+    <button type="button" class="analytics-accept" id="analytics-accept">Разрешить</button>
+  </div>
+</aside>
 </body>
 </html>
